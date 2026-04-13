@@ -65,7 +65,7 @@ dev = [
     "pytest-cov>=4.1.0",
     "mypy>=1.8.0",
     "ruff>=0.1.0",
-    "pre-commit>=3.6.0",
+    "pre-commit>=4.5.1",
 ]
 basyx = [
     "basyx-python-sdk>=2.0.0",
